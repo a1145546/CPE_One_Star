@@ -23,5 +23,4 @@ int main() {
         }
         printf("Optimal train swapping takes %d swaps.\n", swaps);
     }
-    return 0;
 }
